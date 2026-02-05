@@ -1,0 +1,11 @@
+C:\Users\Bushra\OneDrive - Asia Pacific University of Technology And Innovation (APU)\College Programming\ASP.NET MVC\Ecommerce\EcommerceInfrastructure\bin\Debug\net8.0\EcommerceInfrastructure.deps.json
+C:\Users\Bushra\OneDrive - Asia Pacific University of Technology And Innovation (APU)\College Programming\ASP.NET MVC\Ecommerce\EcommerceInfrastructure\bin\Debug\net8.0\EcommerceInfrastructure.dll
+C:\Users\Bushra\OneDrive - Asia Pacific University of Technology And Innovation (APU)\College Programming\ASP.NET MVC\Ecommerce\EcommerceInfrastructure\bin\Debug\net8.0\EcommerceInfrastructure.pdb
+C:\Users\Bushra\OneDrive - Asia Pacific University of Technology And Innovation (APU)\College Programming\ASP.NET MVC\Ecommerce\EcommerceInfrastructure\obj\Debug\net8.0\EcommerceInfrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bushra\OneDrive - Asia Pacific University of Technology And Innovation (APU)\College Programming\ASP.NET MVC\Ecommerce\EcommerceInfrastructure\obj\Debug\net8.0\EcommerceInfrastructure.AssemblyInfoInputs.cache
+C:\Users\Bushra\OneDrive - Asia Pacific University of Technology And Innovation (APU)\College Programming\ASP.NET MVC\Ecommerce\EcommerceInfrastructure\obj\Debug\net8.0\EcommerceInfrastructure.AssemblyInfo.cs
+C:\Users\Bushra\OneDrive - Asia Pacific University of Technology And Innovation (APU)\College Programming\ASP.NET MVC\Ecommerce\EcommerceInfrastructure\obj\Debug\net8.0\EcommerceInfrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Bushra\OneDrive - Asia Pacific University of Technology And Innovation (APU)\College Programming\ASP.NET MVC\Ecommerce\EcommerceInfrastructure\obj\Debug\net8.0\EcommerceInfrastructure.dll
+C:\Users\Bushra\OneDrive - Asia Pacific University of Technology And Innovation (APU)\College Programming\ASP.NET MVC\Ecommerce\EcommerceInfrastructure\obj\Debug\net8.0\refint\EcommerceInfrastructure.dll
+C:\Users\Bushra\OneDrive - Asia Pacific University of Technology And Innovation (APU)\College Programming\ASP.NET MVC\Ecommerce\EcommerceInfrastructure\obj\Debug\net8.0\EcommerceInfrastructure.pdb
+C:\Users\Bushra\OneDrive - Asia Pacific University of Technology And Innovation (APU)\College Programming\ASP.NET MVC\Ecommerce\EcommerceInfrastructure\obj\Debug\net8.0\ref\EcommerceInfrastructure.dll

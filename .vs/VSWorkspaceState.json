@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Ecommerce.Application",
+    "\\Ecommerce.Domain",
+    "\\Ecommerce.Domain\\Common",
+    "\\Ecommerce.Domain\\Entities",
+    "\\EcommerceInfrastructure",
+    "\\EcommerceInfrastructure\\Data",
+    "\\EcommerceWeb",
+    "\\EcommerceWeb\\Controllers"
+  ],
+  "SelectedNode": "\\EcommerceInfrastructure\\Data\\DInitializer.cs",
+  "PreviewInSolutionExplorer": false
+}
